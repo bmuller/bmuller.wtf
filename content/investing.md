@@ -40,12 +40,13 @@ params:
       type: direct-secondary
       defunct: true
     - name: Muse
-      url: https://muse.io
+      url: https://www.crunchbase.com/organization/muse-cd6e
       logo: muse.svg
       type: advisory
       desc: Muse makes it easy to create ecommerce and content websites.
+      defunct: true
     - name: Ava
-      url: https://muse.io
+      url: https://hiava.app
       logo: hi-ava.jpg
       type: advisory
       desc: Ava is an AI-powered household concierge.
